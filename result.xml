@@ -1,0 +1,26 @@
+<testsuites id="" name="" tests="9" failures="0" skipped="0" errors="0" time="17.304834">
+<testsuite name="Reporters.spec.js" timestamp="2025-09-07T15:00:05.065Z" hostname="chromium" tests="3" failures="0" skipped="0" time="11.611" errors="0">
+<testcase name="Test1" classname="Reporters.spec.js" time="5.715">
+</testcase>
+<testcase name="test2" classname="Reporters.spec.js" time="4.049">
+</testcase>
+<testcase name="test3" classname="Reporters.spec.js" time="1.847">
+</testcase>
+</testsuite>
+<testsuite name="Reporters.spec.js" timestamp="2025-09-07T15:00:05.065Z" hostname="firefox" tests="3" failures="0" skipped="0" time="12.204" errors="0">
+<testcase name="Test1" classname="Reporters.spec.js" time="4.582">
+</testcase>
+<testcase name="test2" classname="Reporters.spec.js" time="5.978">
+</testcase>
+<testcase name="test3" classname="Reporters.spec.js" time="1.644">
+</testcase>
+</testsuite>
+<testsuite name="Reporters.spec.js" timestamp="2025-09-07T15:00:05.065Z" hostname="webkit" tests="3" failures="0" skipped="0" time="9.583" errors="0">
+<testcase name="Test1" classname="Reporters.spec.js" time="2.454">
+</testcase>
+<testcase name="test2" classname="Reporters.spec.js" time="4.793">
+</testcase>
+<testcase name="test3" classname="Reporters.spec.js" time="2.336">
+</testcase>
+</testsuite>
+</testsuites>
