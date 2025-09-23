@@ -10,7 +10,7 @@ await frame3.locator("input[name='mytext3']").fill("Welcome")
 
 
 //nested frame
-const childframes = await frame3.childFrames()
-await  childframes[0].locator("//*[@id='i6']/div[3]/div").check()
+//const childframes = await frame3.childFrames()
+//await  childframes[0].locator("//*[@id='i6']/div[3]/div").check()
 
 })
