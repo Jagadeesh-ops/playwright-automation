@@ -29,7 +29,7 @@ test('Handling windows', async({page})=>{
 })
 
 
-test.only('Handling multiple pages/windows', async({})=>{
+test('Handling multiple pages/windows', async({})=>{
 
     const browser=await chromium.launch()
     const context= await browser.newContext()
