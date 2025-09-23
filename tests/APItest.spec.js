@@ -19,7 +19,7 @@ const response = await request.post("https://reqres.in/api/users",
   console.log(await response.json())
     expect(response.status()).toBe(401)
 
-    var res =await response.json()
+    var res =await response.json();
     userid=res.id
 
 })
