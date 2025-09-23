@@ -34,7 +34,7 @@ await page.locator('#filesToUpload').setInputFiles([]);
 
 
 
-test.only('Single file', async({page})=>{
+test('Single file', async({page})=>{
     
 await page.goto('https://practice.expandtesting.com/upload')
 
