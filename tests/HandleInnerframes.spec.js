@@ -13,8 +13,4 @@ await frame3.locator("input[name='mytext3']").fill("Welcome")
 const childframes = await frame3.childFrames()
 await  childframes[0].locator("//*[@id='i6']/div[3]/div").check()
 
-
-
-await page.waitForTimeout(5000)
-
 })

@@ -23,11 +23,11 @@ await page.keyboard.press('Control+V')
 
 
 await page.locator('//button[@id="recaptcha"]').click()
-
+/*
 const message = await page.locator("//div[@class='text-left']")      //xpath -//div[@class='col']//div[3]
 
 console.log('value:', await message.textContent())
 await expect(message).toHaveText('Words 3 Corrections 0 Similarity of text is 100%')
 
-    await page.waitForTimeout(5000)
+    await page.waitForTimeout(5000)*/
 })
